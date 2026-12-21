@@ -43,11 +43,11 @@ Some projects and repositories I've built, maintained, or contributed to:
 ### 📝 Recently Posted
 
 <!--START_SECTION:blog-->
+- [When the Snow Stops](https://blog.trine.dev/posts/2026-12-21-when-the-snow-stops/) - 2026-12-21
 - [Japan in Winter](https://blog.trine.dev/posts/2026-12-17-travel-notes/) - 2026-12-17
 - [Refactoring a Three-Year Obsidian Vault](https://blog.trine.dev/posts/2026-12-05-obsidian-refactor/) - 2026-12-06
 - [Better Call Saul](https://blog.trine.dev/posts/2026-11-24-bcs/) - 2026-11-26
 - [Better Call Saul：一些想法](https://blog.trine.dev/posts/2026-11-24-bcs-zh/) - 2026-11-26
-- [On Gates: Who Checks the Check](https://blog.trine.dev/posts/2026-11-17-gates/) - 2026-11-18
 <!--END_SECTION:blog-->
 
 ### 📊 This Week I Spent My Time On
